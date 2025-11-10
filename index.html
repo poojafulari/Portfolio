@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #faecf4;
+      color: #333333;
+    }
+    header {
+      background: #d59bc2;
+      color: #0b0b0b;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #090909;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    footer {
+      background: #d59bc2;
+      color: #050505;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Pooja Fulari</h1>
+    <p>IT Student | Web Developer | Software Developer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am an IT student passionate about coding, web development, and solving problems with technology.</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Programming: Java, Python, C++</li>
+      <li>Web Development: HTML, CSS, JavaScript, React.js</li>
+      <li>Database: MySQL, Node.js MongoDB</li>
+      <li>Tools: Git, GitHub, VS Code</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p>Employee Management System. <br> <a href="https://github.com/">GitHub Link</a></p>
+      </div>
+      <div class="card">
+        <h3>Project 2</h3>
+        <p>Student Performance Predictor. <br> <a href="https://github.com/">GitHub Link</a></p>
+      </div>
+      <div class="card">
+        <h3>Project 3</h3>
+        <p>Short description of your project. <br> <a href="https://github.com/">GitHub Link</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: poojafulari559@email.com</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/pooja-fulari">linkedin.com/in/yourprofile</a></p>
+    <p>GitHub: <a href="https://github.com/poojafulari/">github.com/yourprofile</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Pooja Fulari | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
